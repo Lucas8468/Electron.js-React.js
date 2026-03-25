@@ -1,0 +1,59 @@
+body {
+  background-color: #053845;
+}
+/* Tablets e dispositivos médios (min-width: 481px) */
+@media screen and (min-width: 481px) {
+    body {
+        background-color: #053845;
+        font-size: 16px;
+    }
+}
+
+/* Desktops e telas grandes (min-width: 1025px) */
+@media screen and (min-width: 1025px) {
+    body {
+        background-color: #053845;
+        font-size: 18px;
+    }
+}
+.container{
+  background-color: #00aec2;
+  border: solid black 3px;
+  border-radius: 10px;
+  padding: 100px;
+  margin-top: 270px;
+  margin-left: 400px;
+  margin-right: 400px;
+  box-shadow: 1px  1px 10px black;
+}
+.Cronometro{
+  text-align: center;
+}
+.Iniciar{
+  border: solid black 3px;
+  border-radius: 10px;
+  background-color: #00aec2;
+  padding: 15px;
+  position: absolute;
+  margin-top: 100px;
+  margin-left: 670px;
+  box-shadow: 1px  1px 10px black;
+}
+.Resetar{
+ border: solid black 3px;
+  border-radius: 10px;
+  background-color: #00aec2;
+  padding: 15px;
+  position: absolute;
+  margin-left: 790px;
+  margin-top: 100px;
+  box-shadow: 1px  1px 10px black;
+}
+.Resetar:hover{
+  text-shadow: 1px 1px 10px black;
+  transition: 1s;
+}
+.Iniciar:hover{
+   text-shadow: 1px 1px 10px black;
+  transition: 1s;
+}
